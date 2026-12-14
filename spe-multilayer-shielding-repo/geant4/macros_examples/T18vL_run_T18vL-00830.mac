@@ -1,0 +1,8 @@
+# T18v-00830: g1=+1.50_Rb=1.845 A10 P_LiH-HDPE_2575 rep1
+/shielding/layerFile config/layers/layers_A10_P_LiH-HDPE_2575.txt
+/shielding/out/tag g1=+1.50_Rb=1.845__A10_P_LiH-HDPE_2575__T18vLr1
+/shielding/out/file results_g4t18vL.csv
+/control/execute macros/gps/gps_g1=+1.50_Rb=1.845_cos_E050.mac
+/run/initialize
+/random/setSeeds 300000830 500000830
+/run/beamOn 500000

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite both the Zenodo software archive and the accompanying JASE article."
+title: "Material-Family Selection and Layer Arrangement in Multilayer SPE Shielding: Geant4 Simulation Code, Pre-Registration Criteria, and Analysis Scripts"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: "MIT"
+type: software
+authors:
+  - family-names: "Hwang"
+    given-names: "Hojun"
+    affiliation: "School of Mechanical Engineering, Kumoh National Institute of Technology"
+  - family-names: "Park"
+    given-names: "Hongsuk"
+    affiliation: "School of Advanced Interdisciplinary Industrial Studies, Kumoh National Institute of Technology"
+keywords:
+  - "space radiation shielding"
+  - "solar particle event"
+  - "multilayer shielding"
+  - "Geant4"
+  - "equivalence test"
+  - "TOST"
+  - "OLTARIS"
+repository-code: "https://github.com/<YOUR_GITHUB_USERNAME>/<YOUR_REPO_NAME>"
+preferred-citation:
+  type: article
+  title: "Material-Family Selection and Layer Arrangement in Multilayer SPE Shielding — Equivalence Verification in Spectral-Hardness Space"
+  authors:
+    - family-names: "Hwang"
+      given-names: "Hojun"
+      affiliation: "School of Mechanical Engineering, Kumoh National Institute of Technology"
+    - family-names: "Park"
+      given-names: "Hongsuk"
+      affiliation: "School of Advanced Interdisciplinary Industrial Studies, Kumoh National Institute of Technology"
+  journal: "Journal of Aerospace System Engineering"
+  year: 2026

@@ -1,0 +1,2 @@
+# material areal_g_cm2 — 스모크 테스트용 단층 Al 5 g/cm2
+Al 5.0

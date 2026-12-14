@@ -1,0 +1,2 @@
+# material areal_g_cm2 (바깥 -> 안쪽)
+W 30.0000

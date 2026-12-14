@@ -1,0 +1,122 @@
+# 고에너지 여집합 변형 — 원본 gps_g1=+1.50_Rb=1.845_cos.mac
+# E>=49.5311 MeV: 점 97..199(103점), 경계 E_boundary=49.5311 MeV, f_hi=2.955500%
+# (E050 저에너지본과 합산 시 100.000% 정합)
+# GPS source macro — results/spectra/grid/g1=+1.50_Rb=1.845.csv
+# tag: g1=+1.50_Rb=1.845
+/gps/particle proton
+/gps/pos/type Plane
+/gps/pos/shape Square
+/gps/pos/halfx 0.5 m
+/gps/pos/halfy 0.5 m
+/gps/pos/centre 0 0 -2.0 cm
+/gps/ang/type cos
+/gps/ang/mintheta 0 deg
+/gps/ang/maxtheta 90 deg
+/gps/ene/type Arb
+/gps/hist/type arb
+# NOTE: 버전에 따라 /gps/hist/type energy 일 수 있음 —
+#       첫 실행 시 /gps/hist/ help로 확인
+/gps/hist/point 49.5311 1.315870e+07
+/gps/hist/point 51.5645 1.217442e+07
+/gps/hist/point 53.6814 1.126150e+07
+/gps/hist/point 55.8852 1.041487e+07
+/gps/hist/point 58.1795 9.629826e+06
+/gps/hist/point 60.568 8.901990e+06
+/gps/hist/point 63.0545 8.227289e+06
+/gps/hist/point 65.6431 7.601937e+06
+/gps/hist/point 68.338 7.022414e+06
+/gps/hist/point 71.1435 6.485445e+06
+/gps/hist/point 74.0641 5.987986e+06
+/gps/hist/point 77.1047 5.527209e+06
+/gps/hist/point 80.2701 5.100481e+06
+/gps/hist/point 83.5655 4.705359e+06
+/gps/hist/point 86.9961 4.339568e+06
+/gps/hist/point 90.5676 4.000996e+06
+/gps/hist/point 94.2857 3.687679e+06
+/gps/hist/point 98.1564 3.397793e+06
+/gps/hist/point 102.186 3.129643e+06
+/gps/hist/point 106.381 2.881652e+06
+/gps/hist/point 110.748 2.652358e+06
+/gps/hist/point 115.295 2.440399e+06
+/gps/hist/point 120.028 2.244514e+06
+/gps/hist/point 124.956 2.063528e+06
+/gps/hist/point 130.086 1.896351e+06
+/gps/hist/point 135.426 1.741973e+06
+/gps/hist/point 140.986 1.599452e+06
+/gps/hist/point 146.774 1.467917e+06
+/gps/hist/point 152.799 1.346556e+06
+/gps/hist/point 159.072 1.234619e+06
+/gps/hist/point 165.603 1.131406e+06
+/gps/hist/point 172.401 1.036271e+06
+/gps/hist/point 179.479 9.486106e+05
+/gps/hist/point 186.847 8.678684e+05
+/gps/hist/point 194.518 7.935263e+05
+/gps/hist/point 202.503 7.251041e+05
+/gps/hist/point 210.817 6.621562e+05
+/gps/hist/point 219.471 6.042697e+05
+/gps/hist/point 228.482 5.510614e+05
+/gps/hist/point 237.861 5.021761e+05
+/gps/hist/point 247.626 4.572845e+05
+/gps/hist/point 257.792 4.160813e+05
+/gps/hist/point 268.376 3.782837e+05
+/gps/hist/point 279.393 3.436294e+05
+/gps/hist/point 290.863 3.118756e+05
+/gps/hist/point 302.804 2.827973e+05
+/gps/hist/point 315.235 2.561860e+05
+/gps/hist/point 328.177 2.318487e+05
+/gps/hist/point 341.65 2.096066e+05
+/gps/hist/point 355.675 1.892945e+05
+/gps/hist/point 370.277 1.707589e+05
+/gps/hist/point 385.478 1.538584e+05
+/gps/hist/point 401.303 1.384617e+05
+/gps/hist/point 417.778 1.244475e+05
+/gps/hist/point 434.929 1.117036e+05
+/gps/hist/point 452.785 1.001263e+05
+/gps/hist/point 471.373 8.961971e+04
+/gps/hist/point 490.724 8.009510e+04
+/gps/hist/point 510.87 7.147060e+04
+/gps/hist/point 531.843 6.367054e+04
+/gps/hist/point 553.677 5.662503e+04
+/gps/hist/point 576.407 5.026955e+04
+/gps/hist/point 600.071 4.454454e+04
+/gps/hist/point 624.706 3.939508e+04
+/gps/hist/point 650.352 3.477047e+04
+/gps/hist/point 677.051 3.062402e+04
+/gps/hist/point 704.846 2.691265e+04
+/gps/hist/point 733.782 2.359674e+04
+/gps/hist/point 763.907 2.063977e+04
+/gps/hist/point 795.267 1.800818e+04
+/gps/hist/point 827.916 1.567108e+04
+/gps/hist/point 861.905 1.360013e+04
+/gps/hist/point 897.289 1.176930e+04
+/gps/hist/point 934.125 1.015470e+04
+/gps/hist/point 972.474 8.734473e+03
+/gps/hist/point 1012.4 7.488602e+03
+/gps/hist/point 1053.96 6.398793e+03
+/gps/hist/point 1097.23 5.448349e+03
+/gps/hist/point 1142.27 4.601546e+03
+/gps/hist/point 1189.17 3.819056e+03
+/gps/hist/point 1237.99 3.166326e+03
+/gps/hist/point 1288.81 2.622384e+03
+/gps/hist/point 1341.72 2.169563e+03
+/gps/hist/point 1396.8 1.792988e+03
+/gps/hist/point 1454.15 1.480154e+03
+/gps/hist/point 1513.84 1.220549e+03
+/gps/hist/point 1575.99 1.005352e+03
+/gps/hist/point 1640.69 8.271645e+02
+/gps/hist/point 1708.05 6.797857e+02
+/gps/hist/point 1778.17 5.580274e+02
+/gps/hist/point 1851.17 4.575509e+02
+/gps/hist/point 1927.16 3.747324e+02
+/gps/hist/point 2006.28 3.065483e+02
+/gps/hist/point 2088.64 2.504788e+02
+/gps/hist/point 2174.39 2.044261e+02
+/gps/hist/point 2263.66 1.666458e+02
+/gps/hist/point 2356.59 1.356890e+02
+/gps/hist/point 2453.33 1.103538e+02
+/gps/hist/point 2554.05 8.964452e+01
+/gps/hist/point 2658.9 7.273686e+01
+/gps/hist/point 2768.06 5.894969e+01
+/gps/hist/point 2881.7 4.772068e+01
+/gps/hist/point 3000 3.858623e+01
+/gps/hist/inter Lin

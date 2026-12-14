@@ -1,0 +1,6 @@
+# Preserve exact byte sequences (CRLF) of SHA-256 sealed preregistration files
+t17/T17_판정기준.md -text
+t17/T17_설계.md -text
+
+# Keep Linux shell scripts with LF line endings
+*.sh text eol=lf

@@ -1,0 +1,4 @@
+tag,nEvents,mean_launch_cos,n_backward,n_prim_hit,hit_frac,mean_entryE_MeV,edep_per_hit_tot_MeV,edep_per_hit_tot_sigma,edep_per_hit_prim_MeV,mean_hit_launch_cos,n_sec_proton,mean_sec_proton_E_MeV
+g1=+1.50_Rb=1.845__A20_S_HDPE__T18sm_QGSP_BERT,100000,6.672969e-01,0,13,1.300000e-04,1.890357e+02,8.475704e+01,1.651296e+01,6.653934e+01,8.377859e-01,2,1.435990e+02
+g1=+1.50_Rb=1.845__A20_S_HDPE__T18sm_QGSP_INCLXX,100000,6.671105e-01,0,18,1.800000e-04,2.802661e+02,1.240105e+02,3.468328e+01,8.255248e+01,8.226838e-01,1,2.881808e+02
+g1=+1.50_Rb=1.845__A20_S_HDPE__T18sm_QGSP_BIC,100000,6.670792e-01,0,18,1.800000e-04,2.910906e+02,9.944808e+01,1.144755e+01,8.964542e+01,8.336953e-01,2,6.150577e+01

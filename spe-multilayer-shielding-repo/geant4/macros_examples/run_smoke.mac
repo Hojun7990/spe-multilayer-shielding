@@ -1,0 +1,20 @@
+# 스모크 테스트: 단색 200 MeV 양성자 x Al 5 g/cm2
+# 기대값: Al 정지능력으로 200MeV 양성자는 ~5.3 g/cm2에서 정지 근방
+# -> 팬텀 선량이 0이 아닌 작은 값 + 중성자 발생 확인 (물리 정상 작동 신호)
+/shielding/layerFile config/layers_smoke.txt
+/shielding/out/tag smoke_Al5_p200
+/shielding/out/file results_g4.csv
+
+/gps/particle proton
+/gps/pos/type Plane
+/gps/pos/shape Square
+/gps/pos/halfx 0.5 m
+/gps/pos/halfy 0.5 m
+/gps/pos/centre 0 0 -2 cm
+/gps/ang/type beam1d
+/gps/direction 0 0 1
+/gps/ene/type Mono
+/gps/ene/mono 200 MeV
+
+/run/initialize
+/run/beamOn 10000

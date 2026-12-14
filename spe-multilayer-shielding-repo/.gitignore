@@ -1,0 +1,34 @@
+# Build artifacts
+geant4/build/
+*.o
+*.obj
+*.exe
+
+# Generated bulk Geant4 macros (reproducible via scripts/)
+geant4/macros/
+
+# Generated figures (reproducible via scripts/make_figures_v3.py)
+figures/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Large binary caches / archives / cluster logs
+*.npz
+*.root
+*.tar
+*.tar.gz
+*.zip
+*.out
+*.err
+g4*.o*
+g4*.e*
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

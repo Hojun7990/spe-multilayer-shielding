@@ -1,0 +1,3 @@
+# material areal_g_cm2 (바깥 -> 안쪽)
+HDPE 15.0000
+LiH 5.0000

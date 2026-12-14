@@ -1,0 +1,4 @@
+# material areal_g_cm2 (바깥 -> 안쪽)
+W 6.6667
+Al 6.6667
+HDPE 6.6667

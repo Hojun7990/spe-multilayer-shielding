@@ -1,0 +1,8 @@
+# T16-00001: pencil-source diag (S_Al, GLE05_Feb1956)
+/shielding/layerFile config/layers/layers_S_Al.txt
+/shielding/out/tag GLE05_Feb1956__S_Al_pen
+/shielding/out/file results_g4t16.csv
+/control/execute macros/gps/gps_GLE05_Feb1956_pen.mac
+/run/initialize
+/random/setSeeds 21001 147140
+/run/beamOn 1000000

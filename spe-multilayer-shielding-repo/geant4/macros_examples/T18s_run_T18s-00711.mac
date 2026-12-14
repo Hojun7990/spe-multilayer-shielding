@@ -1,0 +1,8 @@
+# T18s-00711: GLE05_Feb1956 A20 T_LiH-HDPE-B4C rep1
+/shielding/layerFile config/layers/layers_T_LiH-HDPE-B4C.txt
+/shielding/out/tag GLE05_Feb1956__A20_T_LiH-HDPE-B4C__T18sr1
+/shielding/out/file results_g4t18s.csv
+/control/execute macros/gps/gps_GLE05_Feb1956_cos.mac
+/run/initialize
+/random/setSeeds 300000711 500000711
+/run/beamOn 1000000

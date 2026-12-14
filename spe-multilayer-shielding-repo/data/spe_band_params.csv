@@ -1,0 +1,21 @@
+# Historical SPE events — classical Band function fit parameters
+# Integral rigidity fluence:
+#   F(>R) = J0 * (R/1GV)^(-gamma1) * exp(-R/R0)          , R <  Rb
+#   F(>R) = J0 * (Rb/1GV)^(-gamma1)*exp(-Rb/R0)*(R/Rb)^(-gamma2), R >= Rb
+#   Rb = (gamma2 - gamma1) * R0   [breakpoint rigidity]
+# Units: J0 [cm^-2], R0/Rb [GV]. Protons, event-integrated fluence.
+# Sources: Tylka & Dietrich (2009) catalog; Hu et al. fits; compiled at
+#          zenodo.org/records/16036474 (band_parameters.csv)
+name,date,gle,fit,J0,gamma1,gamma2,R0_GV,note
+GLE05_Feb1956,1956-02-23,5,A,8.79e8,0.584,5.04,0.3207,hardest famous event
+GLE10_Nov1960,1960-11-12,10,A,7.54e8,1.154,6.54,0.216,soft event
+GLE24alt_Aug1972,1972-08-04,24,B,6.47e10,0.869,7.95,0.0713,Aug 1972 main event (alt fit; primary fit has unphysical g1<0)
+GLE25_Aug1972b,1972-08-07,25,A,6.34e6,3.26,6.27,0.298,Aug 1972 second event
+GLE42_Sep1989,1989-09-29,42,A,2.03e10,-0.11,4.58,0.0945,Sep 1989 series start
+GLE43_Oct1989,1989-10-19,43,A,9.09e9,0.91,4.43,0.0844,Oct 1989 benchmark event
+GLE43_Oct1989_hiE,1989-10-19,43,B,1.22e9,0.53,5.81,0.1621,Oct 1989 alternative fit
+GLE44_Oct1989b,1989-10-22,44,A,1.09e9,1.23,7.25,0.135,Oct 1989 series
+GLE45_Oct1989c,1989-10-24,45,A,4.42e7,2.18,5.65,0.385,Oct 1989 series
+GLE65_Oct2003,2003-10-28,65,A,8.44e9,0.01,6.48,0.0888,Halloween storm day1
+GLE66_Oct2003b,2003-10-29,66,A,7.62e7,2.04,6.86,0.206,Halloween storm day2
+GLE67_Nov2003,2003-11-02,67,A,2.27e6,3.5,7.01,0.321,Nov 2003 event

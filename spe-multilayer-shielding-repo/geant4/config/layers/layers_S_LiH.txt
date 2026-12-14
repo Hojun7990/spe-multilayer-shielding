@@ -1,0 +1,2 @@
+# material areal_g_cm2 (바깥 -> 안쪽)
+LiH 20.0000

@@ -1,0 +1,2 @@
+# material areal_g_cm2 — 스모크2: 200MeV 정지 검증 (CSDA~33 < 40)
+Al 40.0

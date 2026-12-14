@@ -1,0 +1,11 @@
+# 검증 기준값 — 양성자 in Al (Bethe-Bloch 직접계산, 밀도효과 미포함 근사)
+# 정식 대조: NIST PSTAR (physics.nist.gov/PhysRefData/Star/Text/PSTAR.html)
+# 상태: 근사값. 정밀 검증 시 PSTAR 표로 교체할 것
+E_MeV,S_over_rho_MeV_cm2_per_g,CSDA_range_g_cm2,source
+50,9.61,2.91,Bethe-Bloch approx (2026-11-20)
+100,5.68,9.98,Bethe-Bloch approx
+150,4.27,20.28,Bethe-Bloch approx
+200,3.53,33.26,Bethe-Bloch approx
+300,2.78,65.63,Bethe-Bloch approx
+500,2.17,148.54,Bethe-Bloch approx
+1000,1.77,410.40,Bethe-Bloch approx

@@ -1,0 +1,8 @@
+# T17-00001: g1=+1.50_Rb=1.845 A20 P_LiH-HDPE_2575 rep1 cos stage1
+/shielding/layerFile config/layers/layers_P_LiH-HDPE_2575.txt
+/shielding/out/tag g1=+1.50_Rb=1.845__A20_P_LiH-HDPE_2575__T17cr1
+/shielding/out/file results_g4t17.csv
+/control/execute macros/gps/gps_g1=+1.50_Rb=1.845_cos.mac
+/run/initialize
+/random/setSeeds 20180433 158840565
+/run/beamOn 1560000

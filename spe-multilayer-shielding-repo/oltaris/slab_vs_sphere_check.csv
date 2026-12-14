@@ -1,0 +1,4 @@
+event,material,t_gcm2,slab_project,slab_dose_mGy,sphere_project,sphere_job_grid_id,sphere_center_dose_mGy,slab_over_sphere,run_date
+GLE05,Al,20,GLE05_Al20,249.5204,GLE05_Al_sph20,7184225,252.6,0.988,2026-12-02
+GLE10,Al,20,GLE10_Al20,153.6481,GLE10_Al_sph20,7184228,155.2,0.990,2026-12-02
+GLE05,HDPE,20,GLE05_HDPE20,183.3729,GLE05_HDPE_sph20,7184231,185.8,0.987,2026-12-02

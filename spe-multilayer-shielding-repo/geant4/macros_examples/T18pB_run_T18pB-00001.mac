@@ -1,0 +1,8 @@
+# T18pB-00001: g1=+1.50_Rb=1.845 A20 P_B4C-Al_2575 rep1
+/shielding/layerFile config/layers/layers_P_B4C-Al_2575.txt
+/shielding/out/tag g1=+1.50_Rb=1.845__A20_P_B4C-Al_2575__T18pBr1
+/shielding/out/file results_g4t18x.csv
+/control/execute macros/gps/gps_g1=+1.50_Rb=1.845_cos.mac
+/run/initialize
+/random/setSeeds 300000001 500000001
+/run/beamOn 1560000
